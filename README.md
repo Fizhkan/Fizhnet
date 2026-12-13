@@ -58,8 +58,8 @@ Studying networking and security concepts (CCNA & CompTIA Security+ foundations)
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/Fizhkan/FIzhnet.git
-cd FIzhnet
+git clone https://github.com/Fizhkan/Fizhnet.git
+cd Fizhnet
 
 # 2. Install dependencies
 npm install
